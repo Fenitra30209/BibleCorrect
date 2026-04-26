@@ -1,0 +1,38 @@
+{
+  "common": {
+    "settings": "Paramètres",
+    "language": "Langue",
+    "verseOfDay": "Verset du jour"
+  },
+  "home": {
+    "greeting": "Bonjour !",
+    "quickAccess": "Accès Rapide",
+    "testaments": "Testaments",
+    "recentlyRead": "Récemment Lu",
+    "oldTestament": "Ancien Testament",
+    "newTestament": "Nouveau Testament",
+    "oldTestamentCount": "39 livres",
+    "newTestamentCount": "27 livres",
+    "chapter": "Chapitre"
+  },
+  "bible": {
+    "title": "La Bible",
+    "subtitle": "Choisir un livre",
+    "all": "Tous",
+    "old": "Ancien",
+    "new": "Nouveau",
+    "oldTestament": "Ancien Testament",
+    "newTestament": "Nouveau Testament"
+  },
+  "search": {
+    "title": "Recherche",
+    "subtitle": "Trouver un verset",
+    "minChars": "Tapez au moins 3 caractères...",
+    "noResults": "Aucun résultat trouvé",
+    "tryOther": "Essayez d'autres mots-clés",
+    "result": "résultat",
+    "results": "résultats",
+    "prompt": "Recherchez dans la Parole de Dieu",
+    "promptSub": "Entrez des mots-clés pour trouver des versets"
+  }
+}

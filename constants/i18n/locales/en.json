@@ -1,0 +1,38 @@
+{
+  "common": {
+    "settings": "Settings",
+    "language": "Language",
+    "verseOfDay": "Verse of the Day"
+  },
+  "home": {
+    "greeting": "Hello!",
+    "quickAccess": "Quick Access",
+    "testaments": "Testaments",
+    "recentlyRead": "Recently Read",
+    "oldTestament": "Old Testament",
+    "newTestament": "New Testament",
+    "oldTestamentCount": "39 books",
+    "newTestamentCount": "27 books",
+    "chapter": "Chapter"
+  },
+  "bible": {
+    "title": "The Bible",
+    "subtitle": "Choose a book",
+    "all": "All",
+    "old": "Old",
+    "new": "New",
+    "oldTestament": "Old Testament",
+    "newTestament": "New Testament"
+  },
+  "search": {
+    "title": "Search",
+    "subtitle": "Find a verse",
+    "minChars": "Type at least 3 characters...",
+    "noResults": "No results found",
+    "tryOther": "Try other keywords",
+    "result": "result",
+    "results": "results",
+    "prompt": "Search the Word of God",
+    "promptSub": "Enter keywords to find verses"
+  }
+}
