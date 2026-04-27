@@ -72,11 +72,7 @@ const AnimatedTabIcon = ({
         {library === 'ionicons' ? (
           <Ionicons name={iconName} size={24} color={color} />
         ) : (
-          <MaterialCommunityIcons
-            name={iconName}
-            size={24}
-            color={color}
-          />
+          <MaterialCommunityIcons name={iconName} size={24} color={color} />
         )}
       </Animated.View>
 
@@ -98,65 +94,71 @@ const AnimatedTabIcon = ({
 export default function TabLayout() {
   return (
     <Tabs
-  screenOptions={{
-    headerShown: false,
-    tabBarShowLabel: false,
-    tabBarStyle: styles.tabBar,
-  }}
->
-  <Tabs.Screen
-    name="index"
-    options={{
-      tabBarIcon: ({ focused }) => (
-        <AnimatedTabIcon
-          iconName="home"
-          label="Accueil"
-          focused={focused}
-        />
-      ),
-    }}
-  />
+      screenOptions={{
+        headerShown: false,
+        tabBarShowLabel: false,
+        tabBarStyle: styles.tabBar,
+      }}
+    >
+      <Tabs.Screen
+        name="index"
+        options={{
+          tabBarIcon: ({ focused }) => (
+            <AnimatedTabIcon iconName="home" label="Accueil" focused={focused} />
+          ),
+        }}
+      />
 
-  <Tabs.Screen
-    name="bible"
-    options={{
-      tabBarIcon: ({ focused }) => (
-        <AnimatedTabIcon
-          iconName="book-open-page-variant"
-          library="material"
-          label="Bible"
-          focused={focused}
-        />
-      ),
-    }}
-  />
+      <Tabs.Screen
+        name="bible"
+        options={{
+          tabBarIcon: ({ focused }) => (
+            <AnimatedTabIcon
+              iconName="book-open-page-variant"
+              library="material"
+              label="Bible"
+              focused={focused}
+            />
+          ),
+        }}
+      />
 
-  <Tabs.Screen
-    name="search"
-    options={{
-      tabBarIcon: ({ focused }) => (
-        <AnimatedTabIcon
-          iconName="search"
-          label="Recherche"
-          focused={focused}
-        />
-      ),
-    }}
-  />
+      {/* ── NOUVEL ONGLET FAVORIS ── */}
+      <Tabs.Screen
+        name="favorites"
+        options={{
+          tabBarIcon: ({ focused }) => (
+            <AnimatedTabIcon
+              iconName={focused ? 'bookmark' : 'bookmark-outline'}
+              label="Favoris"
+              focused={focused}
+            />
+          ),
+        }}
+      />
 
-  <Tabs.Screen
-    name="settings"
-    options={{
-      tabBarIcon: ({ focused }) => (
-        <AnimatedTabIcon
-          iconName="settings-outline"
-          label="Paramètres"
-          focused={focused}
-        />
-      ),
-    }}
-  />
-</Tabs>
+      <Tabs.Screen
+        name="search"
+        options={{
+          tabBarIcon: ({ focused }) => (
+            <AnimatedTabIcon iconName="search" label="Recherche" focused={focused} />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
+        name="settings"
+        options={{
+          tabBarIcon: ({ focused }) => (
+            <AnimatedTabIcon
+              iconName="settings-outline"
+              label="Paramètres"
+              focused={focused}
+            />
+          ),
+        }}
+      />
+    </Tabs>
   );
 }
 
@@ -170,7 +172,7 @@ const styles = StyleSheet.create({
     shadowRadius: 8,
   },
   tabItem: {
-    width: 75,
+    width: 68, // légèrement réduit pour 5 onglets
     height: 58,
     justifyContent: 'center',
     alignItems: 'center',
